@@ -2,11 +2,11 @@ body{
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     margin: 40px;
     background-color: #3dd0a1;
-    color: #222;
+    color: #000000;
 }
 
 h1{
-    color: #183153;
+    color: #070707;
     margin-bottom: 20px;
 }
 
@@ -18,7 +18,7 @@ label{
     display: inline-block;
     width: 100px;
     margin-bottom: 5px;
-    color: #183153;
+    color: #070707;
     font-weight: normal;
     vertical-align: top;
 }
