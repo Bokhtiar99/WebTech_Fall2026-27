@@ -1,0 +1,82 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 40px;
+    background-color: #dce6f1;
+    color: #222;
+}
+
+h1{
+    color: #183153;
+    margin-bottom: 20px;
+}
+
+form{
+    max-width: 400px;
+}
+
+label{
+    display: inline-block;
+    width: 100px;
+    margin-bottom: 5px;
+    color: #183153;
+    font-weight: normal;
+    vertical-align: top;
+}
+
+input[type="text"],
+input[type="email"]{
+    width: 265px;
+    padding: 8px;
+    margin-bottom: 4px;
+    border-radius: 1px;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+textarea{
+    width: 265px;
+    height: 68px;
+    padding: 8px;
+    margin-bottom: 4px;
+    border-radius: 1px;
+    background-color: white;
+    box-sizing: border-box;
+    resize: none;
+}
+
+input[type="radio"]{
+    width: auto;
+    margin-bottom: 10px;
+}
+
+label[for="Female"],
+label[for="Male"],
+label[for="Other"]{
+    width: auto;
+    margin-right: 10px;
+}
+
+#submit{
+    padding: 10px 20px;
+    background-color: #183153;
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#submit{
+    width: auto;
+    margin-top: 10px;
+    margin-left: 104px;
+}
+
+.error{
+    display: block;
+    color: red;
+    font-size: 14px;
+    min-height: 18px;
+    margin-left: 104px;
+    margin-bottom: 10px;
+}
